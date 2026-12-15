@@ -1,0 +1,12 @@
+node_modules/
+dist/
+__pycache__/
+*.pyc
+backend/data/
+.vite/
+*.log
+.venv/
+.idea/
+.vscode/
+*.db
+

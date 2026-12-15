@@ -1,0 +1,13 @@
+{
+  "name": "huinong-broker",
+  "version": "0.1.0",
+  "private": true,
+  "description": "慧农鹰巡本地 MQTT Broker（Aedes）",
+  "main": "broker.js",
+  "scripts": {
+    "start": "node broker.js"
+  },
+  "dependencies": {
+    "aedes": "^0.51.3"
+  }
+}
